@@ -1,0 +1,12 @@
+{
+  "appId": "com.chalkline.billiards",
+  "appName": "ChalkLine",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "never"
+  }
+}
